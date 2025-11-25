@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Test User",
+    "lastname": "One",
+    "age": 28,
+    "email": "test@rentmote.com",
+    "password": "123456"
+  },
+  {
+    "id": 2,
+    "name": "Test User",
+    "age": 25,
+    "lastname": "Two",
+    "email": "user@rentmote.com",
+    "password": "password"
+  }
+]
